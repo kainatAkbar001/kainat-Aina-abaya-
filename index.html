@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kainat Aina | Abaya Collection</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#home">Kainat Aina</a>
+  <nav>
+    <a href="#collection">Collection</a>
+    <a href="#about">Hamare bare mein</a>
+    <a href="#contact">Rabta</a>
+  </nav>
+</header>
+
+<main id="home">
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Kainat Aina<span>Abayas jo har mauqe par saath nibhayen</span></h1>
+      <p>Roz marra se Eid tak, narm kapde aur nafees kadhai ke saath.</p>
+      <a class="btn" href="#collection">Collection dekhein</a>
+    </div>
+    <div class="hero-img">
+      <img src="../images/abya_3.jpg" alt="Emerald abaya with daisy embroidery">
+      <img src="../images/abya_10.jpg" alt="Royal blue paisley abaya">
+    </div>
+  </section>
+
+  <section id="collection" class="collection">
+    <h2>Hamari Collection</h2>
+    <div class="filters" id="filters"></div>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section id="about" class="about">
+    <h2>Hamare bare mein</h2>
+    <p>Kainat Aina mein har abaya narm kapde, saaf silai aur sada magar khoobsurat design ke saath banayi jati hai. Hamara maqsad hai ke aap aaram se rahein aur nikhri hui nazar aayein.</p>
+    <ul>
+      <li>Narm aur aaramdeh fabric</li>
+      <li>Haath ki kadhai aur moti ka kaam</li>
+      <li>Poore Pakistan mein delivery</li>
+    </ul>
+  </section>
+</main>
+
+<footer id="contact">
+  <h2>Order ya sawal ke liye rabta karein</h2>
+  <a class="btn light" id="waMain" href="#" target="_blank" rel="noopener">WhatsApp par message karein</a>
+  <p>&copy; <span id="yr"></span> Kainat Aina. Tamam huqooq mehfooz hain.</p>
+</footer>
+
+<div class="modal" id="modal" hidden>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="mName">
+    <button class="close" id="close" aria-label="Band karein">&times;</button>
+    <img id="mImg" alt="">
+    <div class="info">
+      <h3 id="mName"></h3>
+      <p class="price" id="mPrice"></p>
+      <p id="mDesc"></p>
+      <a class="btn" id="mOrder" href="#" target="_blank" rel="noopener">WhatsApp par order karein</a>
+    </div>
+  </div>
+</div>
+<script src="../js/script.js"></script>
+</body>
+</html>
